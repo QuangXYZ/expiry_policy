@@ -4,567 +4,161 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>End-User License Agreement & Terms of Service – Expiry Date Tracker | KasumiLabs</title>
-    <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="apple-touch-icon" href="favicon.png">
-    <meta name="description"
-        content="End-User License Agreement (EULA) and Terms of Service for Expiry Date Tracker by KasumiLabs.">
-    <meta property="og:title" content="Terms of Service & EULA – Expiry Date Tracker">
-    <meta property="og:description"
-        content="Terms of Service and End-User License Agreement for Expiry Date Tracker app developed by KasumiLabs.">
-    <meta property="og:type" content="website">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
+    <title>Terms of Service & EULA - Expiry Tracker</title>
     <style>
-        :root {
-            --green-1: #1B9E3E;
-            --green-2: #22B44A;
-            --green-3: #2DC653;
-            --green-light: #6EE78A;
-            --green-dark: #0F7A2C;
-            --green-deeper: #0A5C1F;
-            --white: #ffffff;
-            --white-90: rgba(255, 255, 255, 0.9);
-            --white-70: rgba(255, 255, 255, 0.7);
-            --white-50: rgba(255, 255, 255, 0.5);
-            --white-20: rgba(255, 255, 255, 0.2);
-            --white-10: rgba(255, 255, 255, 0.1);
-            --white-05: rgba(255, 255, 255, 0.05);
-            --dark: #0A1F10;
-            --dark-card: rgba(8, 28, 14, 0.75);
-            --shadow: rgba(0, 40, 10, 0.3);
-        }
-
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
 
-        html {
-            scroll-behavior: smooth;
-        }
-
         body {
-            font-family: 'Inter', sans-serif;
-            color: var(--white);
-            overflow-x: hidden;
-            line-height: 1.7;
-            background: var(--green-2);
-            min-height: 100vh;
-        }
-
-        /* Background */
-        .bg-main {
-            position: fixed;
-            inset: 0;
-            z-index: 0;
-            background: linear-gradient(170deg,
-                    #1AAD3E 0%,
-                    #1B9E3E 15%,
-                    #22B44A 35%,
-                    #1DA040 55%,
-                    #189638 75%,
-                    #14862F 100%);
-            pointer-events: none;
-        }
-
-        .bg-shapes {
-            position: fixed;
-            inset: 0;
-            z-index: 0;
-            pointer-events: none;
-            overflow: hidden;
-        }
-
-        .shape {
-            position: absolute;
-            border-radius: 50%;
-            opacity: 0.08;
-            background: white;
-        }
-
-        .shape-1 {
-            width: 500px;
-            height: 500px;
-            top: -150px;
-            right: -100px;
-            border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
-        }
-
-        .shape-2 {
-            width: 400px;
-            height: 400px;
-            bottom: -100px;
-            left: -100px;
-            border-radius: 60% 40% 30% 70% / 50% 60% 40% 50%;
-        }
-
-        .content-wrapper {
-            position: relative;
-            z-index: 1;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
         }
 
         .container {
-            max-width: 900px;
+            max-width: 800px;
             margin: 0 auto;
-            padding: 0 24px;
-        }
-
-        /* Navigation */
-        nav {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            padding: 16px 0;
-            background: rgba(26, 173, 62, 0.85);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border-bottom: 1px solid var(--white-10);
-            transition: all 0.3s ease;
-        }
-
-        .nav-inner {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-        }
-
-        .logo-icon {
-            width: 38px;
-            height: 38px;
-            border-radius: 11px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15), 0 0 0 1px var(--white-20);
-        }
-
-        .logo-icon img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            border-radius: 11px;
-        }
-
-        .logo-text {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-weight: 800;
-            font-size: 1.15rem;
-            color: white;
-            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
-        }
-
-        .nav-links {
-            display: flex;
-            align-items: center;
-            gap: 20px;
-            list-style: none;
-        }
-
-        .nav-links a {
-            color: var(--white-90);
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 600;
-            transition: all 0.2s;
-            padding: 6px 14px;
+            background: white;
+            padding: 40px;
             border-radius: 8px;
-            background: var(--white-10);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
         }
 
-        .nav-links a:hover {
-            color: white;
-            background: var(--white-20);
-        }
-
-        /* Hero / Header */
-        .legal-header {
-            text-align: center;
-            padding: 50px 0 36px;
-        }
-
-        .legal-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: var(--white-10);
-            border: 1px solid var(--white-20);
-            padding: 8px 18px;
-            border-radius: 100px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            letter-spacing: 0.5px;
-            color: var(--white-90);
-            margin-bottom: 16px;
-            backdrop-filter: blur(10px);
-        }
-
-        .legal-title {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 2.5rem;
-            font-weight: 900;
-            line-height: 1.2;
-            color: white;
-            margin-bottom: 12px;
-            letter-spacing: -0.5px;
-            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-        }
-
-        .legal-meta {
-            color: var(--white-70);
-            font-size: 0.95rem;
-        }
-
-        .legal-meta strong {
-            color: white;
-        }
-
-        /* Legal Card */
-        .legal-card {
-            background: var(--dark-card);
-            backdrop-filter: blur(24px);
-            -webkit-backdrop-filter: blur(24px);
-            border: 1px solid var(--white-10);
-            border-radius: 28px;
-            padding: 48px;
-            box-shadow: 0 24px 60px -12px var(--shadow), 0 0 0 1px var(--white-05);
-            margin-bottom: 60px;
-        }
-
-        .section {
-            margin-bottom: 36px;
-        }
-
-        .section:last-child {
-            margin-bottom: 0;
-        }
-
-        h2 {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 1.25rem;
-            font-weight: 800;
-            color: white;
-            margin-bottom: 14px;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        h2::before {
-            content: '';
-            display: inline-block;
-            width: 5px;
-            height: 20px;
-            background: linear-gradient(to bottom, var(--green-light), var(--green-3));
-            border-radius: 3px;
-        }
-
-        p {
-            color: var(--white-90);
-            font-size: 0.98rem;
-            margin-bottom: 14px;
-        }
-
-        p strong {
-            color: white;
-        }
-
-        ul {
-            list-style-type: none;
-            padding-left: 0;
-            margin-bottom: 14px;
-        }
-
-        ul li {
-            position: relative;
-            padding-left: 26px;
-            color: var(--white-90);
-            font-size: 0.95rem;
+        h1 {
+            color: #6C5CE7;
+            font-size: 2em;
             margin-bottom: 10px;
         }
 
-        ul li::before {
-            content: '✓';
-            position: absolute;
-            left: 0;
-            color: var(--green-light);
-            font-weight: 800;
+        h2 {
+            color: #6C5CE7;
+            font-size: 1.5em;
+            margin-top: 30px;
+            margin-bottom: 15px;
         }
 
-        /* Callout Boxes */
-        .callout-box {
-            background: rgba(45, 198, 83, 0.12);
-            border: 1px solid rgba(110, 231, 138, 0.3);
-            border-radius: 18px;
-            padding: 20px 24px;
-            margin: 20px 0;
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
         }
 
-        .callout-box p {
-            color: white;
-            font-size: 0.95rem;
-            margin-bottom: 0;
+        ul {
+            margin-left: 30px;
+            margin-bottom: 15px;
         }
 
-        .warning-box {
-            background: rgba(245, 158, 11, 0.15);
-            border: 1px solid rgba(245, 158, 11, 0.4);
-            border-radius: 18px;
-            padding: 20px 24px;
-            margin: 20px 0;
+        li {
+            margin-bottom: 8px;
         }
 
-        .warning-box p {
-            color: #FEF3C7;
-            font-size: 0.95rem;
-            margin-bottom: 0;
+        .last-updated {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+
+        .contact {
+            margin-top: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 5px;
         }
 
         a {
-            color: var(--green-light);
-            text-decoration: underline;
-            transition: color 0.2s;
+            color: #6C5CE7;
+            text-decoration: none;
         }
 
         a:hover {
-            color: white;
-        }
-
-        /* Contact Pill */
-        .contact-box {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            background: var(--white-10);
-            border: 1px solid var(--white-20);
-            padding: 12px 20px;
-            border-radius: 14px;
-            margin-top: 10px;
-        }
-
-        .contact-box a {
-            color: white;
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        .contact-box a:hover {
             text-decoration: underline;
         }
 
-        /* Footer */
-        footer {
-            border-top: 1px solid var(--white-10);
-            padding: 36px 0;
-            background: rgba(10, 31, 16, 0.6);
-        }
-
-        .footer-inner {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 16px;
-        }
-
-        .footer-left {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-        }
-
-        .footer-copy {
-            color: var(--white-70);
-            font-size: 0.85rem;
-        }
-
-        .footer-links {
-            display: flex;
-            gap: 20px;
-        }
-
-        .footer-links a {
-            color: var(--white-70);
-            text-decoration: none;
-            font-size: 0.85rem;
-            transition: color 0.2s;
-        }
-
-        .footer-links a:hover {
-            color: white;
+        .highlight {
+            background: #f0edff;
+            padding: 15px 20px;
+            border-left: 4px solid #6C5CE7;
+            border-radius: 4px;
+            margin: 15px 0;
         }
 
         @media (max-width: 768px) {
-            .legal-title {
-                font-size: 1.85rem;
+            .container {
+                padding: 20px;
             }
 
-            .legal-card {
-                padding: 28px 20px;
-                border-radius: 20px;
+            h1 {
+                font-size: 1.5em;
             }
 
-            .footer-inner {
-                flex-direction: column;
-                text-align: center;
-            }
-
-            .footer-left {
-                flex-direction: column;
+            h2 {
+                font-size: 1.2em;
             }
         }
     </style>
 </head>
 
 <body>
-    <div class="bg-main"></div>
-    <div class="bg-shapes">
-        <div class="shape shape-1"></div>
-        <div class="shape shape-2"></div>
-    </div>
+    <div class="container">
+        <h1>Terms of Service & EULA</h1>
+        <p class="last-updated"><strong>Last updated:</strong> August 23, 2026</p>
 
-    <div class="content-wrapper">
-        <!-- NAV -->
-        <nav>
-            <div class="container">
-                <div class="nav-inner">
-                    <a href="index.html" class="logo">
-                        <div class="logo-icon"><img src="favicon.png" alt="Expiry Date Tracker"></div>
-                        <span class="logo-text">Expiry Date Tracker</span>
-                    </a>
-                    <ul class="nav-links">
-                        <li><a href="index.html">← Back to Home</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
+        <p>This End-User License Agreement ("<strong>EULA</strong>" or "<strong>Terms of Service</strong>") is a legal agreement between you ("<strong>User</strong>" or "<strong>you</strong>") and <strong>KasumiLabs</strong> ("<strong>we</strong>", "<strong>us</strong>", or "<strong>our</strong>"). This EULA governs your acquisition, download, and use of the <strong>Expiry Tracker</strong> mobile application (the "<strong>Application</strong>"). Please read this agreement carefully. <strong>BY INSTALLING, ACCESSING, OR USING THE APPLICATION, YOU AGREE TO BE BOUND BY THE TERMS OF THIS AGREEMENT.</strong></p>
 
-        <!-- MAIN CONTENT -->
-        <div class="container">
-            <div class="legal-header">
-                <div class="legal-badge">
-                    <span>🛡️ Official Policy & Terms</span>
-                </div>
-                <h1 class="legal-title">End-User License Agreement</h1>
-                <p class="legal-meta">Last updated: <strong>August 23, 2026</strong> • Developer: <strong>KasumiLabs</strong></p>
-            </div>
+        <p>We reserve the right to make changes to these Terms of Service at any time and for any reason. We will alert you about any changes by updating the "Last updated" date of this page. You are encouraged to periodically review these Terms to stay informed of updates.</p>
 
-            <div class="legal-card">
-                <!-- 1. Introduction -->
-                <div class="section">
-                    <h2>1. Overview & Agreement</h2>
-                    <p>This End-User License Agreement ("<strong>EULA</strong>" or "<strong>Terms of Service</strong>") is a legally binding agreement between you ("<strong>User</strong>", "<strong>you</strong>") and <strong>KasumiLabs</strong> ("<strong>Developer</strong>", "<strong>we</strong>", "<strong>us</strong>", "<strong>our</strong>").</p>
-                    <p>This EULA governs your acquisition, download, and use of the <strong>Expiry Date Tracker</strong> mobile application software ("<strong>Software</strong>", "<strong>App</strong>") directly from the Google Play Store or indirectly through authorized channels.</p>
-                    <div class="callout-box">
-                        <p>By downloading, installing, accessing, or using Expiry Date Tracker, you acknowledge that you have read, understood, and agree to be bound by all terms and conditions of this EULA.</p>
-                    </div>
-                </div>
+        <h2>License Grant</h2>
+        <p>KasumiLabs grants you a personal, non-exclusive, non-transferable, revocable, and limited license to download, install, and use the Application on Android devices owned or controlled by you strictly in accordance with this EULA.</p>
 
-                <!-- 2. License Grant -->
-                <div class="section">
-                    <h2>2. License Grant & Restrictions</h2>
-                    <p><strong>KasumiLabs</strong> grants you a personal, non-exclusive, non-transferable, revocable, and limited license to install and use the Software on Android devices under your possession and control, solely for your personal, non-commercial organizational purposes.</p>
-                    <p>You are explicitly <strong>not permitted</strong> to:</p>
-                    <ul>
-                        <li>Decompile, reverse engineer, disassemble, decrypt, or attempt to derive the source code of the Software.</li>
-                        <li>Edit, alter, modify, translate, adapt, or create derivative works from any part of the Software.</li>
-                        <li>Reproduce, duplicate, copy, sell, resell, distribute, or exploit the Software for any commercial purpose without prior written authorization.</li>
-                        <li>Use the Software in any manner that violates any applicable local, state, national, or international laws or regulations.</li>
-                    </ul>
-                </div>
+        <p>You are permitted to load and use the Application for personal, non-commercial organizational purposes. You are <strong>not permitted</strong> to:</p>
+        <ul>
+            <li>Decompile, reverse-engineer, disassemble, decrypt, or attempt to derive the source code of the Application.</li>
+            <li>Edit, alter, modify, translate, adapt, or create derivative works from the Application.</li>
+            <li>Reproduce, duplicate, copy, distribute, resell, or otherwise exploit the Application for any commercial purpose.</li>
+            <li>Allow any third party to use the Application on behalf of or for the benefit of any third party.</li>
+            <li>Use the Application in any manner that breaches any applicable local, national, or international law or regulation.</li>
+        </ul>
 
-                <!-- 3. In-App Subscriptions & Billing -->
-                <div class="section">
-                    <h2>3. In-App Subscriptions & Purchases</h2>
-                    <p>Expiry Date Tracker offers optional auto-renewable in-app subscriptions ("<strong>Expiry Tracker Pro / Premium</strong>") to provide an ad-free experience and additional enhanced productivity features.</p>
-                    <ul>
-                        <li><strong>Payment & Processing:</strong> Payment is securely processed and charged to your Google Play account upon confirmation of purchase.</li>
-                        <li><strong>Auto-Renewal:</strong> Subscriptions automatically renew at the end of each billing cycle (monthly or yearly) unless cancelled at least 24 hours prior to the end of the current period.</li>
-                        <li><strong>Managing & Cancellation:</strong> You can manage, modify, or cancel your subscription at any time via your <strong>Google Play Store &gt; Profile &gt; Payments &amp; Subscriptions</strong>.</li>
-                        <li><strong>Refunds:</strong> All refund requests are governed by and processed in accordance with Google Play Refund Policies.</li>
-                    </ul>
-                </div>
+        <h2>In-App Subscriptions and Billing</h2>
+        <p>The Application offers optional auto-renewable subscriptions ("Expiry Tracker Pro / Premium") that provide an ad-free experience and additional convenience features.</p>
+        <ul>
+            <li><strong>Payment:</strong> Payment is processed securely through <strong>Google Play Billing</strong> and will be charged to your Google Play account upon confirmation of purchase.</li>
+            <li><strong>Auto-Renewal:</strong> Subscriptions automatically renew at the end of each billing cycle (monthly or yearly) unless cancelled at least 24 hours prior to the end of the current period.</li>
+            <li><strong>Cancellation:</strong> You can manage, modify, or cancel your subscription at any time via your Google Play Store account settings (<strong>Google Play Store &gt; Payments &amp; Subscriptions</strong>).</li>
+            <li><strong>Refunds:</strong> Refund requests are subject to Google Play Refund Policies and are handled directly through Google Play.</li>
+        </ul>
 
-                <!-- 4. Important Safety & Health Disclaimer -->
-                <div class="section">
-                    <h2>4. Important Food, Cosmetic & Medicine Disclaimer</h2>
-                    <div class="warning-box">
-                        <p><strong>⚠️ Safety & Health Notice:</strong> Expiry Date Tracker is intended strictly as a personal reminder and organizational tool. You remain exclusively responsible for verifying the physical condition, odor, packaging integrity, and manufacturer expiration labels of food, perishables, cosmetics, or medications prior to use or consumption. <strong>KasumiLabs</strong> assumes no liability for foodborne illnesses, expired medication usage, health complications, or property damage resulting from reliance on the App.</p>
-                    </div>
-                </div>
-
-                <!-- 5. Intellectual Property -->
-                <div class="section">
-                    <h2>5. Intellectual Property & Ownership</h2>
-                    <p>The Software, including its design, interface, graphics, algorithms, code, branding, and assets, is the sole and exclusive intellectual property of <strong>KasumiLabs</strong>. This EULA grants you a license to use the Software, not an ownership right.</p>
-                </div>
-
-                <!-- 6. Termination -->
-                <div class="section">
-                    <h2>6. Termination</h2>
-                    <p>This EULA is effective from the moment you first download, install, or use the Software and remains in effect until terminated. You may terminate this agreement at any time by uninstalling and deleting all copies of the Software from your devices.</p>
-                    <p>KasumiLabs reserves the right to terminate your license immediately without notice if you breach any terms outlined in this agreement.</p>
-                </div>
-
-                <!-- 7. Governing Law -->
-                <div class="section">
-                    <h2>7. Governing Law & Jurisdiction</h2>
-                    <p>This EULA and any dispute or claim arising out of or in connection with it shall be governed by and construed in accordance with the laws of <strong>Vietnam</strong>, without regard to its conflict of law principles.</p>
-                </div>
-
-                <!-- 8. Google Play Terms -->
-                <div class="section">
-                    <h2>8. Google Play Distribution Terms</h2>
-                    <p>You also agree to comply with all relevant Google Play Terms of Service and Developer Distribution Agreements available at: <a href="https://play.google.com/about/developer-distribution-agreement.html" target="_blank" rel="noopener noreferrer">Google Play Developer Distribution Agreement</a>.</p>
-                </div>
-
-                <!-- 9. Contact Us -->
-                <div class="section">
-                    <h2>9. Contact Information</h2>
-                    <p>If you have any questions, suggestions, or concerns regarding this End-User License Agreement, please contact our team at KasumiLabs:</p>
-                    <div class="contact-box">
-                        <span>✉️ Email:</span>
-                        <a href="mailto:quang.kasumi@gmail.com">quang.kasumi@gmail.com</a>
-                    </div>
-                </div>
-            </div>
+        <h2>Food and Health Safety Disclaimer</h2>
+        <div class="highlight">
+            <p><strong>IMPORTANT DISCLAIMER:</strong> Expiry Tracker is designed solely as a personal organizational reminder tool. You are exclusively responsible for inspecting the actual physical condition, smell, seal, packaging, and manufacturer expiration date labels of any food, groceries, medicine, or cosmetics before consumption or usage. KasumiLabs assumes no liability for foodborne illnesses, expired medication usage, allergic reactions, health complications, or property damage resulting from reliance on the Application.</p>
         </div>
 
-        <!-- FOOTER -->
-        <footer>
-            <div class="container">
-                <div class="footer-inner">
-                    <div class="footer-left">
-                        <div class="logo">
-                            <div class="logo-icon" style="width:28px;height:28px;"><img src="favicon.png" alt="Expiry Date Tracker"></div>
-                            <span class="logo-text" style="font-size:1rem;">Expiry Date Tracker</span>
-                        </div>
-                        <span class="footer-copy">© 2026 KasumiLabs. All rights reserved.</span>
-                    </div>
-                    <div class="footer-links">
-                        <a href="index.html">Home</a>
-                        <a href="https://quangxyz.github.io/expiry_policy/" target="_blank" rel="noopener">Privacy Policy</a>
-                        <a href="terms.html">Terms of Service (EULA)</a>
-                        <a href="mailto:quang.kasumi@gmail.com">Contact</a>
-                    </div>
-                </div>
-            </div>
-        </footer>
+        <h2>Intellectual Property and Ownership</h2>
+        <p>KasumiLabs retains all ownership, rights, title, and interest in and to the Application as originally downloaded and all subsequent updates. The Application, including its design, interface, graphics, algorithms, and source code, remains the exclusive property of KasumiLabs.</p>
+
+        <h2>Termination</h2>
+        <p>This EULA is effective from the date you first download or use the Application and shall continue until terminated. You may terminate this agreement at any time by uninstalling and deleting all copies of the Application from your device.</p>
+        <p>Your license will terminate immediately and automatically without notice from KasumiLabs if you fail to comply with any of the provisions of this EULA.</p>
+
+        <h2>Governing Law</h2>
+        <p>This EULA, and any dispute or claim arising out of or in connection with it, shall be governed by and construed in accordance with the laws of <strong>Vietnam</strong>.</p>
+
+        <h2>Google Play Terms</h2>
+        <p>You also agree to comply with the Google Play Distribution Agreement available at: <a href="https://play.google.com/about/developer-distribution-agreement.html" target="_blank" rel="noopener noreferrer">Google Play Developer Distribution Agreement</a>.</p>
+
+        <h2>Privacy Policy</h2>
+        <p>Your privacy is important to us. Please review our <a href="privacy-policy.html">Privacy Policy</a> to understand how data is handled.</p>
+
+        <div class="contact">
+            <h2>Contact Us</h2>
+            <p>If you have any questions or concerns regarding this End-User License Agreement, please contact us:</p>
+            <p><strong>Developer:</strong> KasumiLabs</p>
+            <p><strong>Email:</strong> <a href="mailto:quang.kasumi@gmail.com">quang.kasumi@gmail.com</a></p>
+        </div>
     </div>
 </body>
 
